@@ -237,7 +237,7 @@ MySportsFeed API can be used for example, through Tasker application. JavaScript
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Related Work|Satu Hyle|5 hours| 
 |||| 
 |||| 
 |||| 
