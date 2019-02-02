@@ -225,7 +225,12 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: MySportsFeed is a Restful API which offers consistent data for NFL, MLB, NBA, and NHL including Scoreboard, Boxscores, Schedules, Standings, Injuries and more. This resembles our project API, but in a larger context. It can be found at https://www.mysportsfeeds.com/. One of the functions is that the fans can post comments and record game statistics. They can even correct statistic in case there is wrong information. All additions are reviewed by MySportsFeeds moderators. Fans are awarded for participation experience points. For example, adding a new player rewards you with 50 points. The idea behind this is to make fans feel like they are contributing to the sports statistics. This API can also be used on your own website, for example, if you want to offer your visitors a real-time sports statistic. MySportsFeed API is not hypermedia driven, because it has no ability to open new web pages.
+
+For authentication, they use API keys. API keys are used to track and control how the API is being used, for example, to prevent malicious use or abuse of the API. They have 2 different kinds of keys, one for non-commercial users and one for paying customer/commercial use. All the versions of the MySportsFeed API use the HTTP Basic authentication mechanism. It is a simple challenge and response mechanism with which a server can request authentication information (a user ID and password) from a client. The client passes the authentication information to the server in an Authorization header. All feeds come in both JSON and XML formats and each feed can be PUSHed or PULLed. They do specify that the PUSH-function is limited and applicable only to post-game notifications. Also, the number of requests is limited to 200 requests in 5 minutes in order to save bandwidth. 
+
+MySportsFeed API can be used for example, through Tasker application. JavaScript is used to access the data provided by the API and the code is then copied to the Tasker. In Tasker, you can modify everything easily and create yourself a simple interface to see the sports data you desire. This is called a task in Tasker.
+
 
 
 
