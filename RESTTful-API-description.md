@@ -91,7 +91,9 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: Kyykkä-Data-API offers different functionalities to store and compare statistics of kyykkä games in real-time. Kyykkä is an old and traditional game originally from Karelian. It is played outside, and nowadays university students have affiliate the game with slight edits. One of the biggest changes is to decide to play it during winter time on the icy ground. Because it is a game, it is important to store and compare statistics easily. Kyykkä-Data-API will provide an easy solution for that.
+
+Statistics are saved to the database in real-time at the game field. Later the statistics can be fetched from the database. Statistics are grouped by the leagues, teams, and individuals. Statistics are accessible to anyone, but only registered users can add a new game to the database.
 
 ## Main concepts and relations
 ---
