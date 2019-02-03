@@ -141,7 +141,10 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: Registered user can add new Kyykkä game results and stats to the stats database. This can include the results of individual kyykkä game at realtime.  User may choose from between different type game sets; Individual, Pair and team play. They can choose between Men-category and Woman&Junior category since the rules are little bit different among these groups. Game Results may include the overall score, player names, individual statistics like points per player. Amount of throws, points per throw and so on. Users can also add notes during gameplay, such as text, photos or videos. Registeration process will include a username, password and email.
+
+The Stats database is where all the users can search statistics of every played game or filter searches with stats that interest them the most. They are also able to download everything from the database for their own statistical analyses.
+
 
 
 
