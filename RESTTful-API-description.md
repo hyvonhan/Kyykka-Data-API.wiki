@@ -244,6 +244,6 @@ MySportsFeed API can be used for example, through Tasker application. JavaScript
 |:------: |:----------:|:----------------:|
 |Related Work|Satu Hyle|5 hours| 
 |Main concepts and relations, API uses|Hannu Hyvönen|6 hours| 
-|||| 
+|RESTful API description|Oona Kivelä|4 hours| 
 |||| 
 |||| 
