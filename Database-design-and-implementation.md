@@ -114,7 +114,7 @@ You can get a maximum of 3 points after completing this section.
 |id|integer|-|throw id|auto generated|primary key| 
 |player|string|first name and last name|name of the player|nullable = false|-| 
 |points|integer|values between -80 and 80|points of one throw|nullable = false|-|
-|match|integer|positive number|match id|nullable = false|foreign key| 
+|match|integer|positive number|match id|nullable = false|-| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
