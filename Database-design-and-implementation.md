@@ -116,6 +116,17 @@ You can get a maximum of 3 points after completing this section.
 |points|integer|values between -80 and 80|points of one throw|nullable = false|-|
 |match|integer|positive number|match id|nullable = false|-| 
 
+## Table 2 MATCHES
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|match_id|integer|positive number|id of a single match|auto generated|primary key| 
+|team1|string|name|name of the team1|nullable = false|-| 
+|team2|string|name|name of the team2|nullable = false|-|
+|date|datetime|datetime format|date of the match|nullable = false|-|
+|team1_points|integer|values between -160 and 30|points of team1|nullable = false|-|
+|team2_points|integer|values between -160 and 30|points of team2|nullable = false|-|
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
