@@ -134,6 +134,10 @@ Table 2 descripes results of the played matches. It includes following attribute
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+The diagram below descripes entity relationships of table 1 and table 2. Entities are THROW and MATCHES inside squares. Relationship between these entities is HAPPENS inside diamond. This means 64 throws happen in one match. Primary keys are marked with double underline. Attributes are marked with circles.
+
+LAITA IMAGE TÄHÄN
+
 ## Database implementation
 ---
 <details>
