@@ -117,15 +117,15 @@ Table1 descripes statistics of a single game. Every throw has following attribut
 |id|integer|-|throw id|auto generated|primary key| 
 |player|string(64)|first name and last name|name of the player|nullable = false|-| 
 |points|integer|values between -80 and 80|points of one throw|nullable = false|-|
-|match|integer|positive number|match id|nullable = false|-| 
+|match_id|integer|positive number|match id|nullable = false|foreign key| 
 
 Table 2 descripes results of the played matches. It includes following attributes: match_id, team1, team2, date, team1_points and team2_points. Each match has its own unique match_id which is the primary key of the table. Columns team1 and team2 descripes the name of the teams who were playing. Columns team1_points and team2_points descripes the final score of each of the teams.
 
-## Table 2 MATCHES
+## Table 2 MATCH
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|match_id|integer|positive number|id of a single match|auto generated|primary key| 
+|id|integer|positive number|id of a single match|auto generated|primary key| 
 |team1|string(64)|name|name of the team1|nullable = false|-| 
 |team2|string(64)|name|name of the team2|nullable = false|-|
 |date|datetime|datetime format|date of the match|nullable = false|-|
