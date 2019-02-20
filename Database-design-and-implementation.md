@@ -128,7 +128,7 @@ Table 2 descripes results of the played matches. It includes following attribute
 |id|integer|positive number|id of a single match|auto generated|primary key| 
 |team1|string(64)|name|name of the team1|nullable = false|-| 
 |team2|string(64)|name|name of the team2|nullable = false|-|
-|date|datetime|datetime format|date of the match|nullable = false|-|
+|date|string(64)|date|date of the match|nullable = false|-|
 |team1_points|integer|values between -160 and 30|points of team1|nullable = false|-|
 |team2_points|integer|values between -160 and 30|points of team2|nullable = false|-|
 
