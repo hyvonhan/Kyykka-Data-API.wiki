@@ -137,7 +137,7 @@ Table 2 descripes results of the played matches. It includes following attribute
 The diagram below (Figure 2.) descripes entity relationships of Table 1 and Table 2. Entities are THROW and MATCHES inside squares. Relationship between these entities is HAPPENS inside diamond. This means 64 throws happen in one match. Primary keys are marked with double underline. Attributes are marked with circles.
 
 
-![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/ER-diagram.jpg)
+![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/ER-diagram2.JPG)
 Figure 2. Entity relationships between THROW and MATCHES.
 
 ## Database implementation
