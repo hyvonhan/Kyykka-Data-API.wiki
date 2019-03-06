@@ -85,6 +85,9 @@ You can get a maximum of 25 points after completing this section. More detailed 
 </ol>
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
 
+![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/APImap.jpg)
+Figure 3. APImap for Kyykka-data-API
+
 
 </bloquote>
 
