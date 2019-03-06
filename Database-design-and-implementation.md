@@ -132,13 +132,18 @@ Table 2 descripes results of the played matches. It includes following attribute
 |team1_points|integer|values between -160 and 30|points of team1|nullable = false|-|
 |team2_points|integer|values between -160 and 30|points of team2|nullable = false|-|
 
+## Table 3 PLAYER
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-The diagram below (Figure 2.) descripes entity relationships of Table 1 and Table 2. Entities are THROW and MATCHES inside squares. Relationship between these entities is HAPPENS inside diamond. This means 64 throws happen in one match. Primary keys are marked with double underline. Attributes are marked with circles.
+The diagram below (Figure 2.) descripes entity relationships of Table 1, Table 2 and Table 3. Entities are THROW and MATCH inside squares. Relationship between these entities is HAPPENS inside diamond. This means 64 throws happen in one match. Primary keys are marked with double underline. Attributes are marked with circles.
 
 
-![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/ER-diagram2.JPG)
-Figure 2. Entity relationships between THROW and MATCHES.
+![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/er-kaavio.pdf)
+Figure 2. Entity relationships between THROW, MATCH and PLAYER.
 
 ## Database implementation
 ---
