@@ -120,8 +120,14 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|Match collection|/matches/|Collection of matches in a league|
+|Match item|/matches/{match_id}/|A single match in match collection|
+|Throws in match|/matches/{match_id}/throws/|Throws in a match|
+|Throw item|/matches/{match_id}/throws/{throw_id}/|A single throw in a match|
+|All user statistics|/user_stats/|Collection of user statistics|
+|User statistics|/user_stats/{user_id}/|A single user's statistics|
+
+
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -166,11 +172,12 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|Match collection|x||||| 
+|Match item|x|||x|x|  
+|Throws in match|x|||||  
+|Throw item|x|||x|| 
+|All user statistics|x|||||  
+|User statistics|x|||||  
 
 :pencil2: *Do not forget to include the sequence diagram*
 
