@@ -302,9 +302,15 @@ You can get a maximum of 8 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:*Write your text here*
 
+Our API has 6 different resources, which are presented above in the tables. Each of these resources has its own URIs and this follows the REST principle. Since it is important that every address always accesses the same resource, quesrys are included in the URIs. For example, /matches/{match_id}/throws/ will show you the throws in a specific match.
 
+The uniform interface principle can be divided to four parts. First, we do use URI standard to identify our resources.In our case the resource is JSON documents. Secondly, we use HTTP standard to describe our communication. These means all the requests and actions happen based on this. For example, GET means that you want to retrieve data about the URI identified resource. Thirdly, we use MIME type (Multipurpose Internet Mail Extensions) standard to to indicate the type of our document, which in our case is JSON. The MIME media type for JSON text is application/json. Lastly, we use hypermedia to inform the client about actions that are available in relation to the resource they requested. This is done with Apiary documentation.
+
+Our API also fullfills the connectedness principle, since all of our resoucers do link to each other. There is a path to all the resources atleast from every other resource. We do not have any isolated resources, there is always a relationship between our resources. For example, you can´t search for throws from a game that does not exist.
+  
+Our API is also stateless. A principle for this is that when the client makes an HTTP request, it includes all information necessary for the server to fulfill that request. This is true in our API. Every request happens in isolation, so the server never relies on information from previous requests. 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
