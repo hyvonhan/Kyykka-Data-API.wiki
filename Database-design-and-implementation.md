@@ -283,8 +283,8 @@ In this section you can get a maximum of 2.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Hannu|30 hours| 
+||Oona|30 hours| 
+||Satu|30 hours| 
 |||| 
 |||| 
