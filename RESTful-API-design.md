@@ -124,8 +124,8 @@ You can get a maximum of 2.5 points after completing this section.
 |Match item|/matches/{match_id}/|A single match in match collection|
 |Throws in match|/matches/{match_id}/throws/|Throws in a match|
 |Throw item|/matches/{match_id}/throws/{throw_id}/|A single throw in a match|
-|All user statistics|/user_stats/|Collection of user statistics|
-|User statistics|/user_stats/{user_id}/|A single user's statistics|
+|Player collection|/players/|Collection of players|
+|Player item|/players/{player_name}/|A single player|
 
 
 
@@ -173,11 +173,11 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Match collection|x||||| 
-|Match item|x|||x|x|  
+|Match item|x|x||x|x|  
 |Throws in match|x|||||  
-|Throw item|x|||x|| 
-|All user statistics|x|||||  
-|User statistics|x|||||  
+|Throw item|x|x||x|x| 
+|Player collection|x|||||  
+|Player item|x|x||x|x|  
 
 :pencil2: *Do not forget to include the sequence diagram*
 
