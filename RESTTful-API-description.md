@@ -145,7 +145,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 The Stats database is where all the users can search statistics of every played game or filter searches with stats that interest them the most. They are also able to download everything from the database for their own statistical analyses.
 
-![diagram](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/diagram.jpg)
+![diagram](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/relationdia.JPG)
 
 
 ## API uses
