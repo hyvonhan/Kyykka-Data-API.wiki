@@ -115,7 +115,7 @@ Table1 descripes statistics of a single game. Every throw has following attribut
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|-|throw id|auto generated|primary key| 
-|player|string(64)|first name and last name|name of the player|nullable = false|-| 
+|player_name|string(64)|first name and last name|name of the player|nullable = false|foreign key| 
 |points|integer|values between -80 and 80|points of one throw|nullable = false|-|
 |match_id|integer|positive number|match id|nullable = false|foreign key| 
 
@@ -129,13 +129,16 @@ Table 2 descripes results of the played matches. It includes following attribute
 |team1|string(64)|name|name of the team1|nullable = false|-| 
 |team2|string(64)|name|name of the team2|nullable = false|-|
 |date|string(64)|date|date of the match|nullable = false|-|
-|team1_points|integer|values between -160 and 30|points of team1|nullable = false|-|
-|team2_points|integer|values between -160 and 30|points of team2|nullable = false|-|
+|team1_points|integer|values between -160 and 30|points of team1|nullable = true|-|
+|team2_points|integer|values between -160 and 30|points of team2|nullable = true|-|
 
 ## Table 3 PLAYER
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|positive number|id of a player|auto generated|primary key|
+|name|string(64)|name|name of a player|nullable = false|-|
+|team|string(64)|name|name of a player's team|nullable = false|-|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
