@@ -172,12 +172,12 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Match collection|x||||| 
-|Match item|x|x||x|x|  
-|Throws in match|x|||||  
-|Throw item|x|x||x|x| 
-|Player collection|x|||||  
-|Player item|x|x||x|x|  
+|Match collection|x|||x|| 
+|Match item|x|x|||x|  
+|Throws in match|x|||x||  
+|Throw item|x|x|||x| 
+|Player collection|x|||x||  
+|Player item|x|x|||x|  
 
 :pencil2: *Do not forget to include the sequence diagram*
 
