@@ -145,12 +145,14 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: Registered user can add new Kyykkä game results and stats to the stats database. This can include the results of individual kyykkä game at realtime.  User may choose from between different type game sets; Individual, Pair and team play. They can choose between Men-category and Woman&Junior category since the rules are little bit different among these groups. Game Results may include the overall score, player names, individual statistics like points per player. Amount of throws, points per throw and so on. Users can also add notes during gameplay, such as text, photos or videos. Registeration process will include a username, password and email.
+:pencil2: 
+The user can add the new kyykkä game to API. The user creates a new match with two teams. One team has four to eight players. When the game is being played each throw will be added in real time. Both teams have 16 throws in one round, which is played by four players in a team. Each player has two throws in a row. Each throw can have a value from -40 to 80. At the beginning of the game, there are 80 points on the game square. If every kyykkä is on the line of the game square and they are accidentally thrown back into the game square the value of the throw is -40. Both teams want to empty the game square with the smallest amount as possible of throws.
 
-The Stats database is where all the users can search statistics of every played game or filter searches with stats that interest them the most. They are also able to download everything from the database for their own statistical analyses.
+All the throws are saved into the database on real-time and later they can be found from there. The database is where all the users can search statistics of every played game or filter searches by name of the player or team.
+
 
 ![diagram](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/relationdia.JPG)
-
+Figure 1. Relation diagram.
 
 ## API uses
 ---
