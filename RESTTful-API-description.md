@@ -91,9 +91,13 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: Kyykkä-Data-API offers different functionalities to store and compare statistics of kyykkä games in real-time. Kyykkä is an old and traditional game originally from Karelian. It is played outside, and nowadays university students have affiliate the game with slight edits. One of the biggest changes is to decide to play it during winter time on the icy ground. Because it is a game, it is important to store and compare statistics easily. Kyykkä-Data-API will provide an easy solution for that.
+:pencil2: 
+Kyykkä-Data-API offers different functionalities to store and compare statistics of kyykkä games in real-time. Kyykkä is an old and traditional game originally from Karelian. It is played outside, and nowadays university students have affiliate the game with slight edits. One of the biggest changes is to decide to play it during winter time on the icy ground. 
 
-Statistics are saved to the database in real-time at the game field. Later the statistics can be fetched from the database. Statistics are grouped by the leagues, teams, and individuals. Statistics are accessible to anyone, but only registered users can add a new game to the database.
+Because it is a game, where scores are recorded, it is important to be able to store and compare statistics easily. Kyykkä-Data-API will provide an easy solution for that. Users can keep in track the scores in real-time during the season. Users can compare individual results. Statistics are saved to the database in real-time at the game field. Later the statistics can be fetched from the database. Statistics are grouped by teams and individuals. Statistics are accessible to anyone.
+
+It is more convenient to write the score with mobile phones instead of using pen and paper. Everybody has their phones with them all the time. It saves time since there is no need to rewrite the scores later to the database. It provides more reliable statistics by reducing the hands-on time with records. It disables the possibility of misunderstanding bad handwriting. Suitable also for Doctors! Kyykkä-Data-API is simple and easy to use. This will revolutionize the way kyykkä is played. The recording is faster, more reliable, and more efficient.
+
 
 ## Main concepts and relations
 ---
