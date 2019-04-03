@@ -191,9 +191,9 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: There are mainly two types of clients for our application. First are the people who are playing Kyykkä and want to keep track of the score while playing. They are able to keep track on every detail of the game such as gametype, score and individual players stats during play. They are also able to add notes during gameplay, such as text, photos or videos about the current game.
+:pencil2: There are mainly two types of clients for our application. Firstly are the people who are playing Kyykkä and want to keep track of the score while playing. They are able to keep track on every detail of the game such as points for every individual throw and team stats during play.
 
-Second group are the Kyykka fanatics who can view the scores of played games, search and filter individual interesting stats of played games and download stats for their own analyses. They are also able to view all the notes about a particular match they are interested.
+Second group are the Kyykka fanatics who can view the scores of played games, search and filter individual interesting stats of played games and download stats for their own analyses. They could have a web page as a client which access our Web API and scrapes statistics from there and visualizes those statistics every way they would like.
 
 
 
