@@ -108,18 +108,16 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *The table can have the following structure*
 
-Table1 descripes statistics of a single game. Every throw has following attributes: id, player, points and match. Every single throw has its own unique id which is the primary key of the table. Player column has players first and last name. Points column includes points of a single throw. A single throw can have values between -80 to +80 points.   
-
 ## Table 1 THROW
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|-|throw id|auto generated|primary key| 
-|player_name|string(64)|first name and last name|name of the player|nullable = false|foreign key| 
+|player_id|integer|positive number|id of the player|nullable = false|foreign key| 
 |points|integer|values between -80 and 80|points of one throw|nullable = false|-|
 |match_id|integer|positive number|match id|nullable = false|foreign key| 
 
-Table 2 descripes results of the played matches. It includes following attributes: match_id, team1, team2, date, team1_points and team2_points. Each match has its own unique match_id which is the primary key of the table. Columns team1 and team2 descripes the name of the teams who were playing. Columns team1_points and team2_points descripes the final score of each of the teams.
+Table1 descripes statistics of a single game. Every throw has following attributes: id, player_id, points and match_id. Every single throw has its own unique id which is the primary key of the table. Player_id column has the players id which points to the Player table. Points column includes points of a single throw. A single throw can have values between -80 to +80 points. Match_id has the matches id which points to the Match table.   
 
 ## Table 2 MATCH
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -132,13 +130,17 @@ Table 2 descripes results of the played matches. It includes following attribute
 |team1_points|integer|values between -160 and 30|points of team1|nullable = true|-|
 |team2_points|integer|values between -160 and 30|points of team2|nullable = true|-|
 
+Table 2 descripes results of the played matches. It includes following attributes: match_id, team1, team2, date, team1_points and team2_points. Each match has its own unique match_id which is the primary key of the table. Columns team1 and team2 descripes the name of the teams who were playing. Columns team1_points and team2_points descripes the final score of each of the teams.
+
 ## Table 3 PLAYER
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|positive number|id of a player|auto generated|primary key|
-|name|string(64)|name|name of a player|nullable = false|-|
+|name|string(64)|name|name of a player|nullable = false, unique = true|-|
 |team|string(64)|name|name of a player's team|nullable = false|-|
+
+Table 3 describes the players that are playing in the matches. It includes the following attributes: id, name and team. Every single player has its own unique id which is the primary key of the table. Name column has the name of the player and team column has the name of the team the player belongs to.
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
