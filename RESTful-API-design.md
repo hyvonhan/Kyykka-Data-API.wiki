@@ -118,16 +118,16 @@ You can get a maximum of 2.5 points after completing this section.
 |:-------------------: |:------------:|:--------------------:|
 |Match collection|/matches/|Collection of matches in a league|
 |Match item|/matches/{match_id}/|A single match in match collection|
-|Throws in match|/matches/{match_id}/throws/|Throws in a match|
+|Throw Collection|/matches/{match_id}/throws/|Throws in a match|
 |Throw item|/matches/{match_id}/throws/{throw_id}/|A single throw in a match|
 |Player collection|/players/|Collection of players|
-|Player item|/players/{player_name}/|A single player|
+|Player item|/players/{player_id}/|A single player|
 
 
 
 
 :pencil2: *Draw here your state machine diagram*
-![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/APImap2.JPG)
+![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/APImap3.JPG)
 
 Figure 3. APImap for Kyykka-data-API
 
@@ -174,7 +174,7 @@ ___
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Match collection|x|||x|| 
 |Match item|x|x|||x|  
-|Throws in match|x|||x||  
+|Throw Collection|x|||x||  
 |Throw item|x|x|||x| 
 |Player collection|x|||x||  
 |Player item|x|x|||x|  
@@ -315,8 +315,8 @@ Our API is also stateless. A principle for this is that when the client makes an
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Satu|30 h| 
+||Hannu|30 h| 
+||Oona|30 h| 
 |||| 
 |||| 
