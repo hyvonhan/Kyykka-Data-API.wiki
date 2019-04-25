@@ -76,25 +76,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: *Write here your text*
 
-Table 4. Resources
-|  Resource name       | Resource url | Resource description | Resource requests |
-|:-------------------: |:------------:|:--------------------:|:-----------------:|
-|Match collection|/matches/|Collection of matches in a league|GET, POST|
-|Match item|/matches/{match_id}/|A single match in match collection|GET, PUT, DELETE|
-|Throw Collection|/matches/{match_id}/throws/|Throws in a match|GET, POST|
-|Throw item|/matches/{match_id}/throws/{throw_id}/|A single throw in a match|GET, PUT, DELETE|
-|Player collection|/players/|Collection of players|GET, POST|
-|Player item|/players/{player_id}/|A single player|GET, PUT, DELETE|
-
 Table 5. Resource requests
-|  Resource name       | GET | POST | PUT | DELETE |
-|:-------------------: |:---:|:----:|:---:|:------:|
-|Match collection|Get all the matches from the collection|Add a new match|||
-|Match Item|Get information of a match||Edit a match|Delete a match|
-|Throw collection|Get all the throws from the collection|Add a throw|||
-|Throw item|Get information of a throw||Edit a throw|Delete a throw|
-|Player collection|Get all the players from the collection|Add a player|||
-|Player item|Get information of a player||Edit player information |Delete a player|
+
+|   Resource name      | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|Match collection|Get all the matches from the collection|||Add a new match|| 
+|Match item|Get information of a match|Edit a match|||Delete a match|  
+|Throw collection|Get all the throws from the collection|||Add a throw||  
+|Throw item|Get information of a throw|Edit a throw|||Delete a throw| 
+|Player collection|Get all the players from the collection|||Add a player||  
+|Player item|Get information of a player|Edit player information|||Delete a player|
 
 ## Resources implementation
 <details>
