@@ -195,7 +195,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
-
+![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/Screen_workflow.jpg)
 ## Client implementation
 
 ---
