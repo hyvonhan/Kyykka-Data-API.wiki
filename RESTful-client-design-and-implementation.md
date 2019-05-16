@@ -114,9 +114,13 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
+Our client is a web-based application. At this stage, it has the following functionalities. You are able to see all the games recorded in the database and you are able to add new games. When you add a new game and don´t know the final scores of the game, you can update these later. For each game, you are able to see the throws of a specific game. You can also see the list of players and you have the ability to delete players from the database if they stop playing. Other features are planned for this application.
 
+The goal of the application is to be a simple tool to keep a record of the games, throws in game and players, who play in the games. It is web-based so you can use it anywhere where you have an internet connection. With this application, you can forget about pen and paper and you can be sure, the results stay in a safe place where they are easy to review afterward.
+
+A typical use case for this application is in a university Kyykka league. The person who is recording the throws can use their application to do so. This way he/she can save each individual throw to the database, inside one game. Each throw is written in the boxes of the GUI and saved. After the game has ended, the person recording can see the throws of the game and is able to calculate the final points and update these to the database.
 
 ## Client design
 ### GUI layout
