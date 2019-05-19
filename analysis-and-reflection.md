@@ -122,7 +122,7 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
-
+We have learned so much in this course that our approach to the work has changed almost completely. Most of the time we didn´t have much knowledge about the future steps. For example, while building the models of our databases, we didn´t know how these would be implemented as resources in the API phase. Right now, we can better understand the whole process. Lots remains to be learned how ever. One of the biggest problems we faced was the id and how it works in our API. To avoid some of these problems, we would probably use something else as our primary key than the automatically generated id. We think overall our process would go much smoother and faster if we did this a second time. We did learn how to build a RESTful API from scratch.
 
 ## Comments about the project
 
