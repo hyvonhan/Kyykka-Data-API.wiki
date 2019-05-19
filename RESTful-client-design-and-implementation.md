@@ -272,6 +272,23 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+Below is our client main view. Here you can POST a new match, UPDATE the details of the posted match and DELETE a match. It also shows the match collection.
+
+![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/client_main_view.JPG)
+
+POST example
+
+![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/client_post.JPG)
+
+PUT example
+
+![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/client_update.JPG)
+
+DELETE example
+
+![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/client_delete.JPG)
+
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
