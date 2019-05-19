@@ -292,8 +292,8 @@ DELETE example. Row number eight was deleted.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Satu Hyle|30h| 
+||Hannu Hyvönen|30h| 
+||Oona Kivelä|30h| 
 |||| 
 |||| 
