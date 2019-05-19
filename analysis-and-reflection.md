@@ -161,7 +161,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
-
+The easiest part for us during the project was the management of our group. Everyone worked equally hard and we tried our best to help each other when we got stuck. We have a better understanding of Python than we do have of JavaScript, so coding the Python parts was somewhat easier to us. Overall, there were no easy parts in the project, but we were able to complete all the parts of the project as a group. Building the Apiary documentation was probably the hardest part of the project. It took a long time to do and the syntax of the Apiary itself posed some problems during the time. Our struggles with the Apiary did pay off in the end, because it made the understanding of the API code easier. This project was a very rewarding experience for us.
 
 ## Comments about the course
 
