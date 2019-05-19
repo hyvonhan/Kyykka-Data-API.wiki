@@ -276,15 +276,15 @@ Below is our client main view. Here you can POST a new match, UPDATE the details
 
 ![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/client_main_view.JPG)
 
-POST example
+POST example. Added a new match between keijot and sirpat.
 
 ![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/client_post.JPG)
 
-PUT example
+PUT example. Adjusted points for the teams.
 
 ![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/client_update.JPG)
 
-DELETE example
+DELETE example. Row number eight was deleted.
 
 ![](https://github.com/hyvonhan/Kyykka-Data-API/blob/master/images/client_delete.JPG)
 
