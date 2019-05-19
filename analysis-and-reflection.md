@@ -199,6 +199,12 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
+We all liked the course and learned a lot. This was probably the most useful course of the spring semester. There are not many things that should be changed in this course. Lovelace is a good tool to use in these kinds of courses. The exercises were good and challenging. The only part we think could use improvements is the Apiary exercise. We think it was maybe too long since we still needed to do the same thing in our project. This threw us a little bit behind of the course schedule. 
+
+Instructions given in Lovelace and lectures are enough for inexperienced students too, we are proof of that. It just requires a lot of work. Coding examples were broadly explained, but there are few things which could be improved. For example, there was code like sensor=sensor and sometimes it was hard to interpret. 
+
+We feel like we did get enough support from the teacher whenever we needed some guidance. 
+
 # Project management
 ---
 <details>
