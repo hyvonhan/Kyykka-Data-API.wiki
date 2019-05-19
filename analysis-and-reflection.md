@@ -78,6 +78,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+First, we are very pleased with our API. We do not have much previous experience about the APIs, so this is the first-time we are coding one from a scratch. We would start by going through the code itself to see if some inconsistencies remain to be fixed. Not all the resources are used in our client, so implementing them all is the first thing to do in the future. This will make the client a lot better, since it could provide all the planned functionalities.
+
+The API itself could be improved by adding the following resources: Player statistics, League and future games. The API could have an ability to calculate the stats of the players, which can be interesting for others to see. Also, the players themselves could see how they are doing during the season. By adding the league resource, the API would be more useful to others than just to the student of university. It could keep record of all the leagues where kyykkä is played. We could also have a resource that keeps track of the upcoming games. This would increase the usefulness of the API, since players and audience would know when the next games are played.
+
+The client could use some heavy modifications. We would like it to look more pretty and it would be necessary that it works on mobile phones without problems. Our goal from the beginning was to make something that keeps record of the statistics easier than just plain pen and paper. Maybe developing a mobile phone application would be the right solution to fully implement our client to mobile phones. 
 
 
 ## Lessons learnt
